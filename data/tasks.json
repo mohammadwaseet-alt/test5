@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Define requirements",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "title": "Create data model",
+    "status": "done",
+    "priority": "high"
+  },
+  {
+    "title": "Implement core logic",
+    "status": "in_progress",
+    "priority": "high"
+  },
+  {
+    "title": "Add tests",
+    "status": "todo",
+    "priority": "medium"
+  },
+  {
+    "title": "Write documentation",
+    "status": "todo",
+    "priority": "low"
+  }
+]
